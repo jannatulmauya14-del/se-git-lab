@@ -1,0 +1,8 @@
+Card Serial: T-01
+User Story:
+As a Staff, I want to log in to my staff dashboard so that I can access my daily work securely.
+Acceptance Criteria:
+Staff can enter username.
+Staff can enter password.
+Valid credentials allow login.
+Invalid credentials show an error message.
