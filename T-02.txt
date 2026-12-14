@@ -1,0 +1,8 @@
+T-02
+User Story:
+As a Staff member, I want to register walk-in donors so that their donation records are saved in the system.
+Acceptance Criteria:
+Staff can enter donor name and contact details.
+Staff can select or enter donor blood group.
+Valid details save the walk-in donor record.
+Missing or invalid required fields show an error message.
